@@ -5,9 +5,13 @@ export const Front = (props) => {
         <div className='front'>
             <div className='cir'></div>
             <h1>{props.number}</h1>
-            <p>{props.name}</p>
-            <p>{props.month}</p>
-            <p>{props.year}</p>
+            <div className='name_date'>
+                <p>{props.name}</p>
+                <div className='date'>
+                    <p>{props.month}</p>
+                    <p>{props.year}</p>
+                </div>
+            </div>
         </div>
     )
 }
