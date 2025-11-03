@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.cards {
+  padding: 50px 30px 30px 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.front {
+  width: 447px;
+  height: 245px;
+  background: linear-gradient(#610595, #6348FE);
+  border-radius: 10px;
+  padding: 32px;
+}
+
+.cir {
+  background-color: #FFFFFF;
+  width: 47px;
+  height: 47px;
+  border-radius: 50%;
+  margin-bottom: 64px;
+}
+
+.back {
+  width: 447px;
+  height: 245px;
+  background: linear-gradient(#fff9f9, #D2D3D9);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.form {
+  width: 381px;
+  display: flex;
+  flex-direction: column;
+  padding: 140px 30px;
+}
+
+.form h3 {
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+
+.form input {
+  margin-bottom: 26px;
+  padding: 8px;
+  border: 1px solid #DFDEE0;
+  border-radius: 8px;
+}
+
+.content {
+  display: flex;
+  gap: 40px;
+}
+
+.date input {
+  width: 80px;
+  gap: 10px;
+}
+
+.date {
+  display: flex;
+  gap: 10px;
+}
+
+.date_cvc {
+  display: flex;
+  gap: 20px;
+}
+
+.cvc input {
+  width: 90px;
+}
+
+.confirm_btn {
+  background-color: #21092F;
+  color: #FFFFFF;
+  border-radius: 8px;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.front p,
+.front h1,
+.back h4 {
+  color: #FFFFFF;
+}
+
+.cvc_div {
+  background-color: #ADB5BE;
+  width: 361px;
+  height: 38px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.cvc_top {
+  background-color: #2F2F2F;
+  height: 54px;
+  width: 100%;
+}
+
+.cvc_bottom {
+  height: 54px;
+  width: 100%;
+}
